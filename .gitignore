@@ -1,17 +1,83 @@
-# Ignore CNN datasets
-NeuralNetwork/CNN/data/
 
-# Ignore project datasets
-Project/loan_approval_data.csv
-Project/online_shoppers.csv
-Project/novagen_dataset.csv
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
 
-# Ignore other datasets
-Unsupervised/Anomaly Detection/thyroid_dataset.csv
-DeepLearning/RNN/IMDB Dataset.csv
+# Virtual Environments
+.venv/
+venv/
+env/
 
-# Ignore decoded files
-decodedcosmos/
-
-# Ignore all Jupyter Notebook checkpoints in every folder
+# ==============================
+# Jupyter Notebook
+# ==============================
 .ipynb_checkpoints/
+
+# ==============================
+# IDE and Editor
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# Python Cache
+# ==============================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================
+# Machine Learning Models
+# ==============================
+*.safetensors
+*.pth
+*.pt
+*.h5
+*.keras
+*.onnx
+*.pkl
+*.joblib
+
+# ==============================
+# Datasets
+# ==============================
+*.csv
+*.parquet
+
+# ==============================
+# RAG / Vector Database
+# ==============================
+**/vector_store/
+**/chroma_db/
+**/chroma.sqlite3
+
+# ==============================
+# Logs
+# ==============================
+*.log
+
+# ==============================
+# OS Files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Environment Variables / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Python Packaging
+# ==============================
+build/
+dist/
+*.egg-info/
+
